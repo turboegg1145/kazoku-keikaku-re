@@ -3,7 +3,7 @@ name = "kzn"
 version = "0.1.0"
 edition = "2021"
 description = "家族計画 ～追憶～ (GDT / Ikura GDL) 引擎的 Rust 重写"
-license = "MIT OR Apache-2.0"
+license-file = "../LICENSE"
 
 [lib]
 name = "kzn"
